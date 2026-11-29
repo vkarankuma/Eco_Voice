@@ -1,0 +1,31 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+*.py[cod]
+
+# Secrets and local environment
+backend/.env
+frontend/.env
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Additional environment-file protection
+.env.*
+!.env.example
+backend/.env.*
+!backend/.env.example
+frontend/.env.*
+!frontend/.env.example
+
+# Additional generated files
+**/__pycache__/
+**/.venv/
