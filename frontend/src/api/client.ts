@@ -1,6 +1,6 @@
 import { ActivitySummaryResponse, LanguageCode, UserProfile, VoiceTurnResponse } from "../types";
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:8000";
+const API_BASE = "";
 
 export async function sendVoiceQuery(params: {
   user_id: string;
